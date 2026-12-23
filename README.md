@@ -6,18 +6,20 @@ I'm an AI automation specialist in the Philippines. I build workflows that save 
 
 I also build web apps, using AI coding tools and directing and testing the work myself.
 
-<img src="assets/results.svg" width="100%" alt="About 15 seconds to answer a new lead, in my demo. 267 jobs checked by Rankup in one search. 3 platforms: n8n, Make and Zapier.">
-
 ## What I can take off your hands
 
-- **Replies:** new messages and leads get an answer right away.
-- **Orders:** each one gets saved and tracked, with no copy and paste.
-- **Follow-ups:** nobody gets forgotten.
+Repetitive tasks. If you do it on a computer again and again, I can probably automate it. For example:
+
+- **Replies:** answer new messages and leads right away
+- **Orders and forms:** save each one and alert the right person
+- **Follow-ups:** remind people, so nobody gets forgotten
+- **Copy and paste:** move information between your apps
+- **Reading and sorting:** use AI to read, score or draft things for you to check
 
 ## Projects
 
 <a href="https://rankup-demo-ruby.vercel.app"><img src="assets/card-rankup.svg" width="410" alt="Rankup: finds automation jobs and scores how well each one fits. Built with n8n, Gemini and React. Try the demo."></a>
-<a href="https://www.loom.com/share/6ca7efb4d6c64cef99677093d6deac00"><img src="assets/card-lead.svg" width="410" alt="Speed-to-Lead: a demo that answers a new lead with a personal email. Built with n8n and HubSpot. Watch the demo."></a>
+<a href="https://www.loom.com/share/6ca7efb4d6c64cef99677093d6deac00"><img src="assets/card-lead.svg" width="410" alt="Speed-to-Lead: a demo that emails a new lead back in about 15 seconds. Built with n8n and HubSpot. Watch the demo."></a>
 <a href="https://vonmarie-dev.vercel.app/#/folded-studio"><img src="assets/card-folded.svg" width="410" alt="Folded Studio: takes an order, tracks it, and helps build the gift page. Built with n8n and Node.js. See how it works."></a>
 <a href="https://github.com/vonmarie1/vm-app"><img src="assets/card-infinity.svg" width="410" alt="Infinity: talk to an AI tutor out loud. Started from a tutorial. Built with Next.js and Vapi. See the code."></a>
 
