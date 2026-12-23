@@ -27,7 +27,7 @@ Repetitive tasks. If you do it on a computer again and again, I can probably aut
 
 ## Tools I use
 
-<img src="assets/shelf.svg" width="100%" alt="n8n, Make, Zapier, Gemini, HubSpot, Supabase and React.">
+<img src="assets/keyboard.svg" width="100%" alt="A keyboard where each key is a tool I use: n8n, Make, Zapier, HubSpot, Gmail, Google Sheets, Gemini, OpenAI, Claude, Supabase, Pinecone, React, Next.js, JavaScript and Vercel. The space bar says automate.">
 
 ## Let's talk
 
