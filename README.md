@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/desk-night.svg">
+  <img src="assets/desk-day.svg" width="100%" alt="Pixel-art office with a sign that says Vonmar Viscayno. The computer saves a new lead to HubSpot, alerts the team and sends a reply, while Vonmar has a coffee.">
+</picture>
+
 # Hi, I'm Vonmar
 
 I'm an AI automation specialist in the Philippines. I build workflows that save small businesses time and help them reply faster.
