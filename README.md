@@ -23,7 +23,7 @@ Repetitive tasks. If you do it on a computer again and again, I can probably aut
 <a href="https://vonmarie-dev.vercel.app/#/folded-studio"><img src="assets/card-folded.svg" width="410" alt="Folded Studio: takes an order, tracks it, and helps build the gift page. Built with n8n and Node.js. See how it works."></a>
 <a href="https://github.com/vonmarie1/vm-app"><img src="assets/card-infinity.svg" width="410" alt="Infinity: talk to an AI tutor out loud. Started from a tutorial. Built with Next.js and Vapi. See the code."></a>
 
-**Code:** [Rankup](https://github.com/vonmarie1/rankup) and [Infinity](https://github.com/vonmarie1/vm-app). There's also Zymphony, a Flutter music app ([app](https://github.com/vonmarie1/musicapp-client), [server](https://github.com/vonmarie1/musicapp-server)).
+**Code:** [Rankup](https://github.com/vonmarie1/rankup), [Speed-to-Lead](https://github.com/vonmarie1/n8n-speed-to-lead) and [Infinity](https://github.com/vonmarie1/vm-app). There's also Zymphony, a Flutter music app ([app](https://github.com/vonmarie1/musicapp-client), [server](https://github.com/vonmarie1/musicapp-server)).
 
 ## Tools I use
 
